@@ -1,0 +1,25 @@
+# Rapports générés par l'outil
+*.html
+*.csv
+
+# Artefacts et sorties de build
+output/
+bin/
+obj/
+*.bak
+
+# Tests Pester
+TestResults/
+testResults.xml
+coverage.xml
+
+# Éditeurs et IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store
